@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us | Truro AI WebWorks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div class="logo">
+        <div class="logo-mark">AI</div>
+        <span>Truro AI WebWorks</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link active-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-header">
+        <div class="section-eyebrow">CONTACT</div>
+        <h2 class="section-title">Let us map out your website</h2>
+        <p class="section-subtitle">
+          Share a few details about your business and we will follow up with a short outline and suggested package.
+          No pressure and no hard sell.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-card">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input class="input" type="text" id="name" name="name" placeholder="Your name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input class="input" type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell us about your business</label>
+              <textarea
+                class="textarea"
+                id="message"
+                name="message"
+                placeholder="What do you do, and what do you need your website to help with?"
+              ></textarea>
+              <p class="contact-note">
+                We usually reply within one business day with a short follow up and suggested timeframe.
+              </p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send message
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-aside">
+          <p>
+            We are based in <strong>Truro, Nova Scotia</strong> and work primarily with businesses in Colchester
+            County and surrounding areas. Remote calls are available if that works better for you.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Availability</strong>: Weekdays, 9 a.m. to 5 p.m. Atlantic time</li>
+            <li><strong>Preferred</strong>: Short email summary of what you do and any existing website links</li>
+          </ul>
+          <div class="contact-pill">
+            <span class="contact-pill-dot"></span>
+            Taking new projects for the upcoming month
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>© 2025 Truro AI WebWorks — Truro, Nova Scotia</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const contactForm = document.getElementById("contact-form");
+
+      // Contact form submit handler
+      if (contactForm) {
+        contactForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const name = contactForm.elements["name"].value.trim();
+          const email = contactForm.elements["email"].value.trim();
+          const message = contactForm.elements["message"].value.trim();
+
+          console.log("Contact form submitted:", {
+            name: name,
+            email: email,
+            message: message,
+          });
+
+          alert(
+            (name ? "Thanks, " + name : "Thanks") +
+              "! Your message has been recorded in the console for this demo."
+          );
+
+          contactForm.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
